@@ -9,8 +9,7 @@ import com.hongshu.system.api.domain.SysUser;
  *
  * @author hongshu
  */
-public interface ISysPermissionService
-{
+public interface ISysPermissionService {
     /**
      * 获取角色数据权限
      *

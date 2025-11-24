@@ -1,13 +1,14 @@
 package com.hongshu.common.security.utils;
 
-import java.util.Collection;
-import java.util.List;
 import com.alibaba.fastjson2.JSONArray;
 import com.hongshu.common.core.constant.CacheConstants;
 import com.hongshu.common.core.utils.SpringUtils;
 import com.hongshu.common.core.utils.StringUtils;
 import com.hongshu.common.redis.service.RedisService;
 import com.hongshu.system.api.domain.SysDictData;
+
+import java.util.Collection;
+import java.util.List;
 
 /**
  * 字典工具类

@@ -1,23 +1,23 @@
 package com.hongshu.common.security.auth;
 
-import java.util.Collection;
-import java.util.HashSet;
-import java.util.Set;
-
-import com.hongshu.common.security.annotation.Logical;
-import com.hongshu.common.security.annotation.RequiresLogin;
-import com.hongshu.common.security.annotation.RequiresPermissions;
-import com.hongshu.common.security.annotation.RequiresRoles;
-import com.hongshu.common.security.service.TokenService;
-import com.hongshu.common.security.utils.SecurityUtils;
-import org.springframework.util.PatternMatchUtils;
 import com.hongshu.common.core.context.SecurityContextHolder;
 import com.hongshu.common.core.exception.auth.NotLoginException;
 import com.hongshu.common.core.exception.auth.NotPermissionException;
 import com.hongshu.common.core.exception.auth.NotRoleException;
 import com.hongshu.common.core.utils.SpringUtils;
 import com.hongshu.common.core.utils.StringUtils;
+import com.hongshu.common.security.annotation.Logical;
+import com.hongshu.common.security.annotation.RequiresLogin;
+import com.hongshu.common.security.annotation.RequiresPermissions;
+import com.hongshu.common.security.annotation.RequiresRoles;
+import com.hongshu.common.security.service.TokenService;
+import com.hongshu.common.security.utils.SecurityUtils;
 import com.hongshu.system.api.model.LoginUser;
+import org.springframework.util.PatternMatchUtils;
+
+import java.util.Collection;
+import java.util.HashSet;
+import java.util.Set;
 
 /**
  * Token 权限验证，逻辑实现类

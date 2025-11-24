@@ -1,8 +1,9 @@
 package com.hongshu.common.core.utils.uuid;
 
-import java.util.concurrent.atomic.AtomicInteger;
 import com.hongshu.common.core.utils.DateUtils;
 import com.hongshu.common.core.utils.StringUtils;
+
+import java.util.concurrent.atomic.AtomicInteger;
 
 /**
  * @author hongshu 序列生成类

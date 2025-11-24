@@ -1,10 +1,10 @@
 package com.hongshu.common.core.web.domain;
 
-import java.util.HashMap;
-import java.util.Objects;
-
 import com.hongshu.common.core.constant.HttpStatus;
 import com.hongshu.common.core.utils.StringUtils;
+
+import java.util.HashMap;
+import java.util.Objects;
 
 /**
  * 操作消息提醒

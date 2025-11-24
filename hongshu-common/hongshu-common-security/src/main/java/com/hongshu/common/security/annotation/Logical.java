@@ -4,10 +4,8 @@ package com.hongshu.common.security.annotation;
  * 权限注解的验证模式
  *
  * @author hongshu
- *
  */
-public enum Logical
-{
+public enum Logical {
     /**
      * 必须具有所有的元素
      */

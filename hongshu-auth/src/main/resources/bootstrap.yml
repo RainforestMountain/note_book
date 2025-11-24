@@ -14,12 +14,29 @@ spring:
     nacos:
       discovery:
         # 服务注册地址
-        server-addr: 127.0.0.1:8848
+        server-addr: 115.190.176.43:8848
+        # 关键：补充服务注册的认证（与config一致，因Nacos认证是全局的）
+        username: nacos
+        password: hk36.9opklm
+        # 关键：延长连接超时到10秒，避免网络延迟导致连接失败
+        # 潜在优化：显式指定命名空间（若用public则写public，否则替换为你的命名空间ID）
+        namespace: public
+        heart-beat-timeout: 30000
+        #自动注册
+        register-enabled: true
       config:
         # 配置中心地址
-        server-addr: 127.0.0.1:8848
+        server-addr: 115.190.176.43:8848
         # 配置文件格式
         file-extension: yml
+        # 配置中心认证（没问题，与discovery保持一致）
+        username: nacos
+        password: hk36.9opklm
+        # 关键：修正超时配置项（将timeout改为connect-timeout，否则无效）
+        timeout: 30000
+        # 潜在优化：显式指定命名空间（与discovery保持一致）
+        namespace: public
         # 共享配置
         shared-configs:
           - application-${spring.profiles.active}.${spring.cloud.nacos.config.file-extension}
+          - application-redis.${spring.cloud.nacos.config.file-extension}

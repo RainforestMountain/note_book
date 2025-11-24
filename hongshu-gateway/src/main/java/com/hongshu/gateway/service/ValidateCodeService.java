@@ -1,6 +1,7 @@
 package com.hongshu.gateway.service;
 
 import java.io.IOException;
+
 import com.hongshu.common.core.exception.CaptchaException;
 import com.hongshu.common.core.web.domain.AjaxResult;
 
@@ -9,8 +10,7 @@ import com.hongshu.common.core.web.domain.AjaxResult;
  *
  * @author hongshu
  */
-public interface ValidateCodeService
-{
+public interface ValidateCodeService {
     /**
      * 生成验证码
      */

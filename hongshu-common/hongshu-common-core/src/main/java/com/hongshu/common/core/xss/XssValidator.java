@@ -1,11 +1,11 @@
 package com.hongshu.common.core.xss;
 
-import java.util.regex.Matcher;
-import java.util.regex.Pattern;
+import com.hongshu.common.core.utils.StringUtils;
+
 import javax.validation.ConstraintValidator;
 import javax.validation.ConstraintValidatorContext;
-
-import com.hongshu.common.core.utils.StringUtils;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 /**
  * 自定义xss校验注解实现

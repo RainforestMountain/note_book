@@ -1,7 +1,5 @@
 package com.hongshu.common.sensitive.config;
 
-import java.io.IOException;
-import java.util.Objects;
 import com.fasterxml.jackson.core.JsonGenerator;
 import com.fasterxml.jackson.databind.BeanProperty;
 import com.fasterxml.jackson.databind.JsonMappingException;
@@ -9,9 +7,12 @@ import com.fasterxml.jackson.databind.JsonSerializer;
 import com.fasterxml.jackson.databind.SerializerProvider;
 import com.fasterxml.jackson.databind.ser.ContextualSerializer;
 import com.hongshu.common.security.utils.SecurityUtils;
-import com.hongshu.common.sensitive.enums.DesensitizedType;
 import com.hongshu.common.sensitive.annotation.Sensitive;
+import com.hongshu.common.sensitive.enums.DesensitizedType;
 import com.hongshu.system.api.model.LoginUser;
+
+import java.io.IOException;
+import java.util.Objects;
 
 /**
  * 数据脱敏序列化过滤

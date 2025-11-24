@@ -5,7 +5,6 @@ package com.hongshu.auth.form;
  *
  * @author hongshu
  */
-public class RegisterBody extends LoginBody
-{
+public class RegisterBody extends LoginBody {
 
 }

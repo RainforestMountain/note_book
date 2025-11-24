@@ -1,11 +1,5 @@
 package com.hongshu.common.datascope.aspect;
 
-import java.util.ArrayList;
-import java.util.List;
-import org.aspectj.lang.JoinPoint;
-import org.aspectj.lang.annotation.Aspect;
-import org.aspectj.lang.annotation.Before;
-import org.springframework.stereotype.Component;
 import com.hongshu.common.core.constant.UserConstants;
 import com.hongshu.common.core.context.SecurityContextHolder;
 import com.hongshu.common.core.text.Convert;
@@ -16,6 +10,13 @@ import com.hongshu.common.security.utils.SecurityUtils;
 import com.hongshu.system.api.domain.SysRole;
 import com.hongshu.system.api.domain.SysUser;
 import com.hongshu.system.api.model.LoginUser;
+import org.aspectj.lang.JoinPoint;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.springframework.stereotype.Component;
+
+import java.util.ArrayList;
+import java.util.List;
 
 /**
  * 数据过滤处理

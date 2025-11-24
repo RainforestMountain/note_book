@@ -1,6 +1,7 @@
 package com.hongshu.system.service;
 
 import java.util.List;
+
 import com.hongshu.system.api.domain.SysLogininfor;
 
 /**
@@ -8,8 +9,7 @@ import com.hongshu.system.api.domain.SysLogininfor;
  *
  * @author hongshu
  */
-public interface ISysLogininforService
-{
+public interface ISysLogininforService {
     /**
      * 新增系统登录日志
      *
